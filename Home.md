@@ -1,8 +1,55 @@
-Welcome to the filezilla-dokumentasjon wiki!
-# FileZilla Dokumentasjon
+# Filezilla dokumentasjon
 
-Velkommen til dokumentasjonen for FileZilla.
+FileZilla er et program som brukes til å koble seg til en server og overføre filer. Denne dokumentasjonen forklarer hvordan en nybegynner kan laste ned, installere og bruke programmet.
 
-## Innhold
+## 1. Sikker nedlasting
 
-Her vil vi samle informasjon og veiledninger om FileZilla.
+Last ned FileZilla fra den offisielle nettsiden:
+
+[Offisiell FileZilla-nettside](https://filezilla-project.org/)
+
+> Bruk alltid den offisielle nettsiden for å unngå falske eller usikre programmer.
+
+<u>Ikke last ned FileZilla fra tilfeldige nettsider.</u>
+
+### Hva skal du laste ned?
+
+- Velg **FileZilla Client**
+- Velg riktig versjon for operativsystemet ditt
+- Last ned installasjonsfilen
+
+![FileZilla Client](BILDE-LENKE-HER)
+
+## 2. Installasjon
+
+Når installasjonsfilen er lastet ned, åpner du filen og følger instruksjonene.
+
+### Steg for steg
+
+1. Åpne installasjonsfilen.
+2. Velg språk hvis du får valget.
+3. Følg instruksjonene i installasjonsprogrammet.
+4. Start FileZilla når installasjonen er ferdig.
+
+*Les nøye gjennom hvert steg under installasjonen.*
+
+![Installasjon av FileZilla](BILDE-LENKE-HER)
+
+## 3. Bruk
+
+FileZilla brukes til å koble datamaskinen din til en server.
+
+### Tilkobling og filoverføring
+
+For å koble til en server trenger du vanligvis:
+
+- **Host**
+- **Username**
+- **Password**
+- **Port**
+
+Når du er koblet til, ser du vanligvis filene på datamaskinen på den ene siden og filene på serveren på den andre siden. Du kan dra filer mellom dem for å laste opp eller laste ned filer.
+
+<u>Kontroller alltid at du overfører filen til riktig mappe.</u>
+
+Mer informasjon finner du i [den offisielle FileZilla-dokumentasjonen](https://wiki.filezilla-project.org/Documentation).
