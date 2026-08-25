@@ -19,7 +19,6 @@ Last ned FileZilla fra den offisielle nettsiden:
 - Last ned installasjonsfilen
 <img width="493" height="384" alt="Screenshot 2026-08-25 at 10 56 56" src="https://github.com/user-attachments/assets/489a088e-d477-4524-b0f2-b3014f743d9c" />
 
-![FileZilla Client](BILDE-LENKE-HER)
 
 ## 2. Installasjon
 
@@ -36,7 +35,6 @@ Når installasjonsfilen er lastet ned, åpner du filen og følger instruksjonene
 
 *Les nøye gjennom hvert steg under installasjonen.*
 
-![Installasjon av FileZilla](BILDE-LENKE-HER)
 
 ## 3. Bruk
 
